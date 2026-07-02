@@ -1,0 +1,60 @@
+*{
+    margin: 0;padding: 0;
+}
+body{
+    margin: 0;
+    background-repeat: no-repeat;
+}
+.form{
+    font-family:"Times New Roman", Times, serif;
+    display: flex;
+    height: 100%;
+    padding: 110px 550px;
+}
+.form1{
+    width: 380px;
+    background: #000;
+    opacity: 0.6;
+    border-radius: 10px;
+    margin-top: 50px;
+}
+form{
+    width: 100%;
+    text-align: center;
+}
+
+form h2{
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+form select{
+    margin: 4px 0;
+    height: 30px;
+    width:94%;
+    border-radius: 3px;
+    background: #181717;
+    text-align: center;
+    border: 1px 5c5c5c solid;
+    font-size: 15px;
+    color: white;
+}
+form input{
+    margin: 4px 0;
+    height: 30px;
+    width: 90%;
+    border-radius: 3px;
+    background: #181717;
+    text-align: center;
+    border: 1px 5c5c5c solid;
+    font-size: 15px;
+    color: white;
+}
+form button{
+    margin-top: 20px;
+    border: none;
+    background-color: #ff0000;
+    width: 50%;
+    padding: 10px 0;
+    border-radius: 4px;
+    color: #ffffff;
+}

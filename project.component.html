@@ -1,0 +1,38 @@
+<html>
+    <head><title>Currency Converter Project</title></head>
+<body>
+    <div class="form">
+    <div class="form1">
+            <form>
+                <h2 style="color: white;margin-top: 50px;">Currency Conveter</h2>
+                <div>    
+                    <select #other>
+                        <option value="USD">United States Doller USD</option>
+                        <option value="EUR">Euro EUR</option>
+                        <option value="JPY">Japanese Yen JPY</option>
+                        <option value="AFN">Afghan Afghani AFN</option>
+                        <option value="DZD">Algerian Dinar DZD</option>
+                        <option value="ARS">Argentine Peso ARS</option>
+                        <option value="AUD">Australian Dollar AUD</option>
+                        <option value="AZN">Azerbaijani Manat AZN</option>
+                        <option value="BSD">Bahamian Dollar BSD</option>
+                        <option value="BHD">Bahraini Dinar BHD</option>
+                        <option value="BDT">Bangladeshi Taka BDT</option>
+                        <option value="BBD">Barbadian Dollar BBD</option>
+                        <option value="BYN">Belarusian Ruble BYN</option>
+                        <option value="BMD">Bermudian Dollar BMD</option>
+                        <option value="BTN">Bhutanese Ngultrum BTN</option>
+                    </select>     
+                </div>
+                <div>
+                    <input type="text" placeholder="Quantity" #cur>  
+                </div>
+                <button (click)="conveter(cur,other)">Convert Currency</button>
+                <div style="margin-top:15px; font-style: bold;">
+                    <input type="text" placeholder="{{conv}}" #cur>      
+                </div>
+            </form>
+    </div></div>
+</body>
+
+</html>

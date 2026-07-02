@@ -1,0 +1,74 @@
+import { Component } from '@angular/core';
+
+@Component({
+  selector: 'app-project',
+  templateUrl: './project.component.html',
+  styleUrls: ['./project.component.css']
+})
+export class ProjectComponent {
+  conv=0;
+  title='Converter';
+  conveter(curr:any,other:any)
+  {
+    if(other.value=="USD")
+    {
+      this.conv=parseInt(curr.value)*82.05;
+    }
+    if(other.value=="EUR")
+    {
+      this.conv=parseInt(curr.value)*89.15;
+    }
+    if(other.value=="JPY")
+    {
+      this.conv=parseInt(curr.value)*0.57;
+    }
+    if(other.value=="AFN")
+    {
+      this.conv=parseInt(curr.value)*0.95;
+    }
+    if(other.value=="DZD")
+    {
+      this.conv=parseInt(curr.value)*0.60;
+    }
+    if(other.value=="ARS")
+    {
+      this.conv=parseInt(curr.value)*0.32;
+    }
+    if(other.value=="AUD")
+    {
+      this.conv=parseInt(curr.value)*54.92;
+    }
+    if(other.value=="AZN")
+    {
+      this.conv=parseInt(curr.value)*48.26;
+    }
+    if(other.value=="BSD")
+    {
+      this.conv=parseInt(curr.value)*82.05;
+    }
+    if(other.value=="BHD")
+    {
+      this.conv=parseInt(curr.value)*217.64;
+    }
+    if(other.value=="BDT")
+    {
+      this.conv=parseInt(curr.value)*0.75;
+    }
+    if(other.value=="BBD")
+    {
+      this.conv=parseInt(curr.value)*40.63;
+    }
+    if(other.value=="BYN")
+    {
+      this.conv=parseInt(curr.value)*32.50;
+    }
+    if(other.value=="BMD")
+    {
+      this.conv=parseInt(curr.value)*82.05;
+    }
+    if(other.value=="BTN")
+    {
+      this.conv=parseInt(curr.value)*1.00;
+    }
+  }
+}
