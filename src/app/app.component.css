@@ -1,0 +1,13 @@
+.app-shell {
+  width: 100%;
+  max-width: 440px;
+  margin: 0 auto;
+  padding: 32px;
+  text-align: center;
+}
+
+.app-shell h1 {
+  margin-bottom: 24px;
+  color: #f8fafc;
+  font-size: 2rem;
+}

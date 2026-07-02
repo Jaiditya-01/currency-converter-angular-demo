@@ -2,80 +2,108 @@
 
 ## Overview
 
-This repository currently contains a single Angular component for converting selected currencies into Indian Rupees using fixed exchange rates.
+This repository is a complete Angular project for converting selected currencies into Indian Rupees (INR) using fixed exchange rates.
 
-## Included files
+## Project structure
 
-- `project.component.ts` — conversion logic and component class
-- `project.component.html` — component template and input controls
-- `project.component.css` — component styling
-- `project.component.spec.ts` — test file placeholder
+- `package.json` — npm scripts and dependencies
+- `angular.json` — Angular CLI workspace configuration
+- `tsconfig.json` / `tsconfig.app.json` / `tsconfig.spec.json` — TypeScript configuration
+- `karma.conf.js` — test runner configuration
+- `src/index.html` — application shell
+- `src/main.ts` — Angular bootstrap code
+- `src/polyfills.ts` — required polyfills
+- `src/styles.css` — global styles
+- `src/app/app.module.ts` — root Angular module
+- `src/app/app.component.*` — root app shell
+- `src/app/project/project.component.*` — currency converter feature component
 
-## What this component does
+## What it does
 
-- Lets the user select a currency from a dropdown
-- Accepts a quantity
-- Converts that quantity to Indian Rupees (INR) using hard-coded conversion rates
+The app lets the user:
 
-## Current status
+- choose a currency from a dropdown
+- enter an amount
+- convert that amount to INR using pre-defined exchange rates
+- see the converted result immediately
 
-This folder is not a complete Angular application yet.
+## Supported currencies
 
-### Missing files for a runnable repository
+- USD — United States Dollar
+- EUR — Euro
+- GBP — British Pound Sterling
+- AUD — Australian Dollar
+- CAD — Canadian Dollar
+- CHF — Swiss Franc
+- CNY — Chinese Yuan
+- JPY — Japanese Yen
+- SGD — Singapore Dollar
+- AED — United Arab Emirates Dirham
+- SAR — Saudi Riyal
+- BHD — Bahraini Dinar
+- PKR — Pakistani Rupee
+- BDT — Bangladeshi Taka
+- NPR — Nepalese Rupee
 
-To publish as a full Angular project, you should add or generate these files at minimum:
+## How to run locally
 
-- `package.json`
-- `angular.json`
-- `tsconfig.json`
-- `src/main.ts`
-- `src/index.html`
-- `src/app/app.module.ts`
-- `src/app/app.component.*`
+1. Install dependencies:
 
-If you want to publish just this component as a code sample, the README still documents its purpose and usage.
-
-## How to use this component
-
-1. Create or open an Angular project.
-2. Add this component to the project under `src/app/project/`.
-3. Register the component in `AppModule`.
-4. Place the component selector in a template, for example:
-
-```html
-<app-project></app-project>
+```bash
+npm install
 ```
+
+2. Start the development server:
+
+```bash
+npm start
+```
+
+3. Open the app in your browser at:
+
+```text
+http://localhost:4200
+```
+
+## How to use the app
+
+- Choose a currency from the dropdown.
+- Enter the amount you want to convert.
+- Click `Convert to INR`.
+- The converted value appears below the button.
 
 ## Notes and improvements
 
-- The component currently uses fixed exchange rates; real applications should use a currency API for current rates.
-- The conversion uses `parseInt(...)`, which only handles whole numbers. Use `parseFloat(...)` or stronger validation for decimal amounts.
-- The template uses `placeholder="{{conv}}"` for the output. It would be better to bind the output value directly and make the field read-only.
-- The button inside the form should specify `type="button"` to avoid form submission reloads.
+- The currency exchange rates are fixed in the component.
+- For up-to-date rates, replace the fixed rates with a live currency exchange API.
+- The current implementation validates amount input and rejects invalid values.
 
 ## Publishing to GitHub
 
-1. Initialize a Git repository in this folder:
+1. Initialize a Git repository in this folder if you have not already:
 
 ```bash
 git init
 ```
 
-2. Add files and commit:
+2. Stage and commit the files:
 
 ```bash
 git add .
-git commit -m "Add currency converter component"
+git commit -m "Initial Angular currency converter app"
 ```
 
-3. Create a repository on GitHub.
-4. Add the GitHub remote and push:
+3. Create a GitHub repository.
+4. Add the remote and push:
 
 ```bash
 git remote add origin https://github.com/<your-user>/<your-repo>.git
 git push -u origin main
 ```
 
-## Recommended next step
+## Recommended enhancements
 
-If your goal is a publishable Angular repo, generate a full Angular application and then copy these files into the app module structure.
+- Add live exchange rate fetching from an API.
+- Improve accessibility and keyboard navigation.
+- Add unit tests for the currency converter logic.
+- Support converting to multiple target currencies instead of always INR.
